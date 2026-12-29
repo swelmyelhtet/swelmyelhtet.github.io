@@ -83,5 +83,19 @@
     "text": "သူနဲ့နီးရာ ပုဇွန်တောင် ocean နားမှာ 🤪",
     "type": "video",
     "src": "assets/vid_1798558048340.mp4"
+  },
+  {
+    "date": "30 October 2026",
+    "isoDate": "2026-10-30",
+    "location": "Yangon",
+    "title": ".",
+    "text": "စံရိပ်ငြိမ် ဂမုန်းပွင့်မှာ အအေးသောက်",
+    "type": "carousel",
+    "images": [
+      "assets/img_1798558312732.jpg",
+      "assets/img_1798558315188.jpg",
+      "assets/img_1798558317447.jpg",
+      "assets/img_1798558319695.jpg"
+    ]
   }
 ]
