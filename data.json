@@ -60,5 +60,13 @@
       "assets/img_1798509958569.jpg",
       "assets/img_1798509960856.jpg"
     ]
+  },
+  {
+    "date": "29 December 2026",
+    "isoDate": "2026-12-29",
+    "location": "Yangon",
+    "title": "Test",
+    "text": "Test",
+    "type": "text"
   }
 ]
