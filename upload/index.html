@@ -5,7 +5,7 @@
 <title>Our Memo</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png?v=2"><link rel="icon" type="image/svg+xml" href="../assets/logo.svg?v=2"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2">
 <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css"></head><body>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="progress.css"></head><body>
 <main class="form"><a href="../">Back</a><h1>Add a memory</h1>
 <label>Date<input type="date" id="date"></label>
 <label>Location<input id="loc" value="Yangon"></label>
@@ -14,4 +14,6 @@
 <label>Up to 10 photos or 1 video<input type="file" id="files" accept="image/*,video/*" multiple></label>
 <label>Enter Key<input type="password" id="token" autocomplete="off"></label>
 <button id="send">Post</button><p id="status" role="status"></p></main>
+<div id="up" role="status" hidden><div id="ring"><span><i>♥</i></span></div><b id="pct">0%</b><p id="upmsg"></p></div>
+<script src="progress.js"></script>
 <script src="../admin.js?v=21"></script></body></html>
