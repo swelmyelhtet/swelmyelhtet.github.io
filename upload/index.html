@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://api.github.com; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Our Memo</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png?v=2"><link rel="icon" type="image/svg+xml" href="../assets/logo.svg?v=2"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body>
+<main class="form"><a href="../">Back</a><h1>Add a memory</h1>
+<label>Date<input type="date" id="date"></label>
+<label>Location<input id="loc" value="Yangon"></label>
+<label>Title<input id="title"></label>
+<label>Story<textarea id="text" rows="5"></textarea></label>
+<label>Up to 10 photos or 1 video<input type="file" id="files" accept="image/*,video/*" multiple></label>
+<label>GitHub token<input type="password" id="token" autocomplete="off"></label>
+<p>Everything you post is visible to everyone.</p>
+<button id="send">Post</button><p id="status" role="status"></p></main>
+<script src="../admin.js?v=21"></script></body></html>

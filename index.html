@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' ; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Our Memo</title>
+<link rel="icon" type="image/png" href="assets/favicon.png?v=2"><link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=2"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=18"></head><body>
+<div id="splash" class="loading" role="status" aria-label="Loading"><span class="spin">♥</span></div>
+<div class="floats" aria-hidden="true"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+<header class="hero">
+<h1>Still falling<br>for you</h1>
+<p class="lead">MiMi, PaPa, and all our little moments 💜</p>
+<div class="pair"><span class="face"><img src="assets/profile1.png" alt="Profile 1"></span><span class="link"><svg viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20H10L15 14L20 20L25 3L31 37L36 20H42L46 16L49 20H71L74 16L78 20H84L89 3L95 37L100 14L105 20H120"/><path class="beatline" pathLength="100" d="M0 20H10L15 14L20 20L25 3L31 37L36 20H42L46 16L49 20H60"/><path class="beatline" pathLength="100" d="M120 20H105L100 14L95 37L89 3L84 20H78L74 16L71 20H60"/></svg><i>♥</i></span><span class="face"><img src="assets/profile2.png" alt="Profile 2"></span></div>
+<div class="love"><svg viewBox="0 0 200 186" aria-hidden="true"><defs><clipPath id="cp"><path d="M100 172C40 130 10 100 10 62C10 34 31 14 57 14C76 14 92 25 100 42C108 25 124 14 143 14C169 14 190 34 190 62C190 100 160 130 100 172Z"/></clipPath><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6ad5"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<g clip-path="url(#cp)"><rect width="200" height="186" fill="#1b0b3a"/><g id="level"><path class="wave" fill="url(#lg)" d="M0 0q25-12 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0V200H0Z"/></g></g><path d="M100 172C40 130 10 100 10 62C10 34 31 14 57 14C76 14 92 25 100 42C108 25 124 14 143 14C169 14 190 34 190 62C190 100 160 130 100 172Z" fill="none" stroke="#ff9be4" stroke-width="4"/></svg>
+<div class="num"><b id="total"></b><span>days</span></div></div>
+<div class="card"><span class="label">you’ve been mine for</span><p id="days" class="span"></p></div>
+<div class="actions"><a class="go" href="#mem">Open our memories →</a><a class="add" href="upload/">+ Add memory</a></div></header>
+<nav id="mem" hidden><select id="month" aria-label="Choose a month"></select><button id="order">Oldest first</button></nav>
+<main id="list" hidden><p>Loading...</p></main>
+<dialog id="box" aria-label="Photo viewer"><img id="big" alt=""><div id="thumbs"></div></dialog>
+<script src="app.js?v=16"></script></body></html>
